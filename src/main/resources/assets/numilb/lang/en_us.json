@@ -1,0 +1,13 @@
+{
+  "itemGroup.numilb": "Example Mod Tab",
+  "block.numilb.example_block": "Example Block",
+  "item.numilb.example_item": "Example Item",
+
+  "numilb.configuration.title": "Create Numismatics Leaderboard  Configs",
+  "numilb.configuration.section.numilb.common.toml": "Create Numismatics Leaderboard  Configs",
+  "numilb.configuration.section.numilb.common.toml.title": "Create Numismatics Leaderboard  Configs",
+  "numilb.configuration.items": "Item List",
+  "numilb.configuration.logDirtBlock": "Log Dirt Block",
+  "numilb.configuration.magicNumberIntroduction": "Magic Number Text",
+  "numilb.configuration.magicNumber": "Magic Number"
+}
